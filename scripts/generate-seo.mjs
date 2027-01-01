@@ -4,7 +4,7 @@ import { loadRegistry } from './load-registry.mjs';
 
 const { STUDIOS, TOOLS, getCanonicalToolUrl } = await loadRegistry();
 
-const BASE_URL = (process.env.SITE_URL || 'https://westmeretools.com').replace(/\/+$/, '');
+const BASE_URL = (process.env.SITE_URL || 'https://westmere.tools').replace(/\/+$/, '');
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const staticRoutes = [

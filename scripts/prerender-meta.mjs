@@ -10,7 +10,7 @@ import { loadRegistry } from './load-registry.mjs';
 
 const { STUDIOS, TOOLS, getCanonicalToolUrl } = await loadRegistry();
 
-const BASE_URL = (process.env.SITE_URL || 'https://westmeretools.com').replace(/\/+$/, '');
+const BASE_URL = (process.env.SITE_URL || 'https://westmere.tools').replace(/\/+$/, '');
 const distDir = path.resolve('dist');
 const template = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
 
