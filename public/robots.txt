@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.westmere.tools/sitemap.xml
+Sitemap: https://westmere.tools/sitemap.xml
