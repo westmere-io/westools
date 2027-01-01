@@ -36,7 +36,7 @@ function injectMeta(html, { title, description, route }) {
 
 const pages = [
   { route: '/', title: 'WESTMERE TOOLS — Powerful tools. Simplified workflows.', description: 'Eight focused studios for Image, PDF, AI, Developer, Text, SEO, Business, and Creator workflows in your browser.' },
-  { route: '/settings/api-keys', title: 'API Key Settings — WESTMERE TOOLS', description: 'Configure your own Google Gemini or OpenAI API key locally in your browser.' },
+  { route: '/settings/api-keys', title: 'API Key Settings - WESTMERE TOOLS', description: 'Configure your own Google Gemini or OpenAI API key locally in your browser.' },
   { route: '/about', title: 'About — WESTMERE TOOLS', description: 'Learn about WESTMERE TOOLS and our browser-first architecture.' },
   { route: '/privacy', title: 'Privacy Policy — WESTMERE TOOLS', description: 'On-device processing, storage keys, and every named external service.' },
   { route: '/terms', title: 'Terms of Use — WESTMERE TOOLS', description: 'Terms and conditions for using WESTMERE TOOLS.' },
