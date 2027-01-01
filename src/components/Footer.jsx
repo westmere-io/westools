@@ -57,9 +57,21 @@ export function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <span>&copy; {new Date().getFullYear()} {SITE_CONFIG.name}. {SITE_CONFIG.tagline}</span>
-        <span>Built with React, Vite, Web Workers, and WebAssembly.</span>
-      </div>
+  <span>
+    © {new Date().getFullYear()} {SITE_CONFIG.name}. All rights reserved.
+  </span>
+
+  <span>
+    Owned by{" "}
+    <a
+      href="https://westmere.io/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Westmere
+    </a>
+  </span>
+</div>
     </footer>
   );
 }
